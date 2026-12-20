@@ -1,6 +1,6 @@
-# sherlock-reasoning · 通用深度推理引擎
+# sherlock-reasoning · 扮演福尔摩斯帮你解决问题
 
-把零散信息变成一张可检验的推演图：证据账本 → 假设铺开 → 推演链 → 证据对照（ACH）→ 概率与演化 → 鉴别性检验 → 裁决。任何领域通用，不限于案件。
+这是一个让 AI 扮演福尔摩斯来帮你解决问题的 skill。你把零散线索、现象、异常、证词、人物信息扔过来，它按福尔摩斯的路子做多线推演：列证据账本、铺开假设、逐条推演、用证据对照（ACH）、给概率与演化，最后告诉你最可能是什么、还缺什么、下一步怎么验证。任何领域通用，不限于案件——排障、看人、做判断都一样。
 
 ## 调用方式
 
@@ -13,7 +13,7 @@ sherlock-reasoning：<你要解决的问题，手上的零散信息直接贴后�
 **Claude Code（skill）**
 
 ```bash
-git clone https://github.com/<你的用户名>/sherlock-reasoning.git ~/.claude/skills/sherlock-reasoning
+git clone https://github.com/heiban4/sherlock-reasoning.git ~/.claude/skills/sherlock-reasoning
 ```
 
 新会话里发 `sherlock-reasoning：<描述>` 即可。
